@@ -12,6 +12,8 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-extra-dark.svg"><img src="assets/stack-extra-light.svg" width="100%" alt="Engineering, CI/CD, Testing &amp; UI/UX"></picture>
+
 <a href="https://github.com/darrehanrasool/darrehanrasool"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-darrehanrasool-dark.svg"><img src="assets/project-darrehanrasool-light.svg" width="49%" alt="darrehanrasool"></picture></a>&nbsp;<a href="https://github.com/darrehanrasool/Recursion"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-recursion-dark.svg"><img src="assets/project-recursion-light.svg" width="49%" alt="Recursion"></picture></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
