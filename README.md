@@ -1,7 +1,3 @@
-<div align="left">
-  <img src="https://komarev.com/ghpvc/?username=darrehan&label=Profile%20views&color=9ccbfb&style=flat" alt="Profile views" />
-</div>
-
 <div align="center">
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Hi, I&#x27;m Dar Rehan Rasool"></picture>
@@ -10,7 +6,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg"><img src="assets/about-light.svg" width="100%" alt="About me"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg?v=3"><img src="assets/stack-light.svg?v=3" width="100%" alt="Tech stack"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
 
 <a href="https://github.com/darrehanrasool/darrehanrasool"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-darrehanrasool-dark.svg"><img src="assets/project-darrehanrasool-light.svg" width="49%" alt="darrehanrasool"></picture></a>&nbsp;<a href="https://github.com/darrehanrasool/Recursion"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-recursion-dark.svg"><img src="assets/project-recursion-light.svg" width="49%" alt="Recursion"></picture></a>
 
@@ -18,7 +14,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg"><img src="assets/streak-light.svg" width="100%" alt="Streak"></picture>
 
-<a href="https://github.com/darrehanrasool?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-1-dark.svg"><img src="assets/button-1-light.svg" width="auto" alt="All repositories"></picture></a>&nbsp;&nbsp;<a href="https://linkedin.com/in/darrehanrasool"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-2-dark.svg"><img src="assets/button-2-light.svg" width="auto" alt="LinkedIn"></picture></a>&nbsp;&nbsp;<a href="https://portfolio-blue-delta-71.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-portfolio-dark.svg"><img src="assets/button-portfolio-light.svg" width="auto" alt="Portfolio"></picture></a>
+<a href="https://github.com/darrehanrasool?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-1-dark.svg"><img src="assets/button-1-light.svg" width="auto" alt="All repositories"></picture></a>&nbsp;&nbsp;<a href="https://linkedin.com/in/darrehanrasool"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-2-dark.svg"><img src="assets/button-2-light.svg" width="auto" alt="LinkedIn"></picture></a>
 
 <a href="https://metawka.github.io/expressive-profile/?from=darrehanrasool"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/credit-dark.svg"><img src="assets/credit-light.svg" width="auto" alt="Made with Expressive Profile"></picture></a>
 
