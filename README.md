@@ -1,5 +1,5 @@
 <div align="left">
-  <img src="https://komarev.com/ghpvc/?username=darrehan&label=Profile%20views&color=9ccbfb&style=for-the-badge" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=darrehan&label=Profile%20views&color=9ccbfb&style=flat" alt="Profile views" />
 </div>
 
 <div align="center">
