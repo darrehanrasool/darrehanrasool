@@ -10,7 +10,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg"><img src="assets/about-light.svg" width="100%" alt="About me"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg?v=3"><img src="assets/stack-light.svg?v=3" width="100%" alt="Tech stack"></picture>
 
 <a href="https://github.com/darrehanrasool/darrehanrasool"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-darrehanrasool-dark.svg"><img src="assets/project-darrehanrasool-light.svg" width="49%" alt="darrehanrasool"></picture></a>&nbsp;<a href="https://github.com/darrehanrasool/Recursion"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-recursion-dark.svg"><img src="assets/project-recursion-light.svg" width="49%" alt="Recursion"></picture></a>
 
