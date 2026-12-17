@@ -8,6 +8,8 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-l-dark.svg"><img src="assets/social-l-light.svg" width="13.953%" alt=""></picture><a href="https://linkedin.com/in/darrehanrasool"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-1-dark.svg"><img src="assets/social-1-light.svg" width="17.245%" alt="linkedin"></picture></a><a href="https://www.youtube.com/@darrehanrasool"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-2-dark.svg"><img src="assets/social-2-light.svg" width="17.583%" alt="youtube"></picture></a><a href="https://instagram.com/darrehanrasool"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-3-dark.svg"><img src="assets/social-3-light.svg" width="18.836%" alt="instagram"></picture></a><a href="https://facebook.com/dar.rehan.rasool"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-4-dark.svg"><img src="assets/social-4-light.svg" width="18.426%" alt="facebook"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-r-dark.svg"><img src="assets/social-r-light.svg" width="13.953%" alt=""></picture>
 
+<a href="https://portfolio-blue-delta-71.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Live_Site-8a2be2?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg"><img src="assets/about-light.svg" width="100%" alt="About me"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
