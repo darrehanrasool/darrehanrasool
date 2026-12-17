@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="248" viewBox="0 0 840 248" role="img" aria-label="Extended Tech Stack">
+<style>text{font-family:"Google Sans","Segoe UI",Roboto,sans-serif}</style>
+<rect width="840" height="248" rx="32" fill="#f1f3f9"/>
+<text x="28" y="42" fill="#181c20" font-size="20" font-weight="700">Engineering, CI/CD, Testing &amp; UI/UX</text>
+<text x="28" y="78" fill="#42474e" font-size="12" font-weight="700" letter-spacing="1.1">CI/CD, TESTING &amp; INFRA</text>
+<rect x="28.5" y="92" width="148.0" height="35" rx="10" fill="#f1f3f9" stroke="#c2c7cf"/>
+<circle cx="43.5" cy="109.5" r="4.5" fill="#38bdf8"/>
+<text x="54.5" y="114.0" fill="#42474e" font-size="13.5" font-weight="500">CI/CD Pipelines</text>
+<rect x="185.5" y="92" width="84.0" height="35" rx="10" fill="#f1f3f9" stroke="#c2c7cf"/>
+<circle cx="200.5" cy="109.5" r="4.5" fill="#2496ed"/>
+<text x="211.5" y="114.0" fill="#42474e" font-size="13.5" font-weight="500">Docker</text>
+<rect x="278.5" y="92" width="87.2" height="35" rx="10" fill="#f1f3f9" stroke="#c2c7cf"/>
+<circle cx="293.5" cy="109.5" r="4.5" fill="#ff6c37"/>
+<text x="304.5" y="114.0" fill="#42474e" font-size="13.5" font-weight="500">Postman</text>
+<rect x="374.7" y="92" width="84.0" height="35" rx="10" fill="#f1f3f9" stroke="#c2c7cf"/>
+<circle cx="389.7" cy="109.5" r="4.5" fill="#0a9edc"/>
+<text x="400.7" y="114.0" fill="#42474e" font-size="13.5" font-weight="500">Pytest</text>
+<rect x="467.7" y="92" width="84.0" height="35" rx="10" fill="#f1f3f9" stroke="#c2c7cf"/>
+<circle cx="482.7" cy="109.5" r="4.5" fill="#c21325"/>
+<text x="493.7" y="114.0" fill="#42474e" font-size="13.5" font-weight="500">Jest</text>
+<rect x="560.7" y="92" width="163.2" height="35" rx="10" fill="#f1f3f9" stroke="#c2c7cf"/>
+<circle cx="575.7" cy="109.5" r="4.5" fill="#fcc624"/>
+<text x="586.7" y="114.0" fill="#42474e" font-size="13.5" font-weight="500">Linux / HPC Slurm</text>
+<text x="28" y="164" fill="#42474e" font-size="12" font-weight="700" letter-spacing="1.1">UI/UX, 3D &amp; VISUALIZATION</text>
+<rect x="28.5" y="178" width="110.0" height="35" rx="10" fill="#f1f3f9" stroke="#c2c7cf"/>
+<circle cx="43.5" cy="195.5" r="4.5" fill="#3178c6"/>
+<text x="54.5" y="200.0" fill="#42474e" font-size="13.5" font-weight="500">TypeScript</text>
+<rect x="147.5" y="178" width="125.2" height="35" rx="10" fill="#f1f3f9" stroke="#c2c7cf"/>
+<circle cx="162.5" cy="195.5" r="4.5" fill="#06b6d4"/>
+<text x="173.5" y="200.0" fill="#42474e" font-size="13.5" font-weight="500">Tailwind CSS</text>
+<rect x="281.7" y="178" width="84.0" height="35" rx="10" fill="#f1f3f9" stroke="#c2c7cf"/>
+<circle cx="296.7" cy="195.5" r="4.5" fill="#f24e1e"/>
+<text x="307.7" y="200.0" fill="#42474e" font-size="13.5" font-weight="500">Figma</text>
+<rect x="374.7" y="178" width="94.8" height="35" rx="10" fill="#f1f3f9" stroke="#c2c7cf"/>
+<circle cx="389.7" cy="195.5" r="4.5" fill="#a855f7"/>
+<text x="400.7" y="200.0" fill="#42474e" font-size="13.5" font-weight="500">Three.js</text>
+<rect x="478.5" y="178" width="132.8" height="35" rx="10" fill="#f1f3f9" stroke="#c2c7cf"/>
+<circle cx="493.5" cy="195.5" r="4.5" fill="#ec4899"/>
+<text x="504.5" y="200.0" fill="#42474e" font-size="13.5" font-weight="500">Framer Motion</text>
+<rect x="620.3" y="178" width="110.0" height="35" rx="10" fill="#f1f3f9" stroke="#c2c7cf"/>
+<circle cx="635.3" cy="195.5" r="4.5" fill="#10b981"/>
+<text x="646.3" y="200.0" fill="#42474e" font-size="13.5" font-weight="500">Matplotlib</text>
+</svg>
