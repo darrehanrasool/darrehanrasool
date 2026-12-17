@@ -1,0 +1,188 @@
+{
+  "version": 1,
+  "login": "darrehanrasool",
+  "seed": "#0E75B6",
+  "seedFromAvatar": false,
+  "scheme": "tonalSpot",
+  "motion": true,
+  "iconFill": true,
+  "order": [
+    "hero",
+    "socials",
+    "about",
+    "stack",
+    "projects",
+    "stats",
+    "streak",
+    "wave",
+    "buttons"
+  ],
+  "hidden": [
+    "wave"
+  ],
+  "hero": {
+    "greeting": "Hi, I'm",
+    "name": "Dar Rehan Rasool",
+    "subtitle": "AI/ML & Full-Stack Developer",
+    "typing": true,
+    "avatarShape": "cookie12",
+    "chips": [
+      {
+        "icon": "location_on",
+        "label": "Srinagar, Kashmir"
+      },
+      {
+        "icon": "code",
+        "label": "Python"
+      },
+      {
+        "icon": "psychology",
+        "label": "AI & ML"
+      }
+    ]
+  },
+  "about": {
+    "title": "About me",
+    "items": [
+      {
+        "icon": "psychology",
+        "label": "AI & Deep Learning"
+      },
+      {
+        "icon": "code",
+        "label": "Full-Stack Web"
+      },
+      {
+        "icon": "school",
+        "label": "Computer Science"
+      }
+    ]
+  },
+  "stack": {
+    "title": "Tech stack",
+    "groups": [
+      {
+        "title": "AI & Data",
+        "items": [
+          {
+            "icon": "brand:python",
+            "label": "Python"
+          },
+          {
+            "icon": "brand:pytorch",
+            "label": "PyTorch"
+          },
+          {
+            "icon": "brand:pandas",
+            "label": "Pandas"
+          },
+          {
+            "icon": "brand:numpy",
+            "label": "NumPy"
+          },
+          {
+            "icon": "brand:fastapi",
+            "label": "FastAPI"
+          }
+        ]
+      },
+      {
+        "title": "Web & DevOps",
+        "items": [
+          {
+            "icon": "brand:react",
+            "label": "React"
+          },
+          {
+            "icon": "brand:nextdotjs",
+            "label": "Next.js"
+          },
+          {
+            "icon": "brand:nodedotjs",
+            "label": "Node.js"
+          },
+          {
+            "icon": "brand:mongodb",
+            "label": "MongoDB"
+          },
+          {
+            "icon": "brand:docker",
+            "label": "Docker"
+          },
+          {
+            "icon": "brand:git",
+            "label": "Git"
+          },
+          {
+            "icon": "brand:githubactions",
+            "label": "GitHub Actions"
+          }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "source": "pinned",
+    "repos": [],
+    "overrides": {},
+    "empty": "No description yet.",
+    "fork": "Fork"
+  },
+  "stats": {
+    "title": "GitHub activity",
+    "stars": "Stars earned",
+    "contributions": "Contributions this year",
+    "repos": "Public repos",
+    "followers": "Followers",
+    "calendar": "Last 21 days",
+    "weekdays": "SMTWTFS",
+    "languages": "Languages across my repositories",
+    "showLanguages": true
+  },
+  "streak": {
+    "title": "Streak",
+    "current": "Current streak",
+    "longest": "Longest this year",
+    "days": "days"
+  },
+  "socials": {
+    "items": [
+      {
+        "icon": "brand:linkedin",
+        "url": "https://linkedin.com/in/darrehanrasool"
+      },
+      {
+        "icon": "brand:youtube",
+        "url": "https://www.youtube.com/@darrehanrasool"
+      },
+      {
+        "icon": "brand:instagram",
+        "url": "https://instagram.com/darrehanrasool"
+      },
+      {
+        "icon": "brand:facebook",
+        "url": "https://facebook.com/dar.rehan.rasool"
+      }
+    ],
+    "variant": "chip",
+    "fill": "tonal",
+    "card": true
+  },
+  "buttons": {
+    "items": [
+      {
+        "icon": "book_2",
+        "label": "All repositories",
+        "url": "",
+        "style": "filled"
+      },
+      {
+        "icon": "work",
+        "label": "LinkedIn",
+        "url": "https://linkedin.com/in/darrehanrasool",
+        "style": "tonal"
+      }
+    ],
+    "card": false
+  }
+}

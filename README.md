@@ -1,9 +1,25 @@
 <div align="left">
 <img src="https://komarev.com/ghpvc/?username=darrehan&label=Profile%20views&color=0e75b6&style=flat" alt="darrehan" />
 </div>
-<div align="left"> 
-<a href="https://github.com/darrehanrasol">
-    <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=18&duration=2000&pause=100&multiline=true&width=500&height=80&lines=Dar+Rehan+Rasool;Computer+Science+Learner" alt="Typing SVG" />
-</a>
-</div>
 
+<div align="center">
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Hi, I&#x27;m Dar Rehan Rasool"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-l-dark.svg"><img src="assets/social-l-light.svg" width="13.953%" alt=""></picture><a href="https://linkedin.com/in/darrehanrasool"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-1-dark.svg"><img src="assets/social-1-light.svg" width="17.245%" alt="linkedin"></picture></a><a href="https://www.youtube.com/@darrehanrasool"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-2-dark.svg"><img src="assets/social-2-light.svg" width="17.583%" alt="youtube"></picture></a><a href="https://instagram.com/darrehanrasool"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-3-dark.svg"><img src="assets/social-3-light.svg" width="18.836%" alt="instagram"></picture></a><a href="https://facebook.com/dar.rehan.rasool"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-4-dark.svg"><img src="assets/social-4-light.svg" width="18.426%" alt="facebook"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-r-dark.svg"><img src="assets/social-r-light.svg" width="13.953%" alt=""></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg"><img src="assets/about-light.svg" width="100%" alt="About me"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
+
+<a href="https://github.com/darrehanrasool/darrehanrasool"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-darrehanrasool-dark.svg"><img src="assets/project-darrehanrasool-light.svg" width="49%" alt="darrehanrasool"></picture></a>&nbsp;<a href="https://github.com/darrehanrasool/Recursion"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-recursion-dark.svg"><img src="assets/project-recursion-light.svg" width="49%" alt="Recursion"></picture></a>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg"><img src="assets/streak-light.svg" width="100%" alt="Streak"></picture>
+
+<a href="https://github.com/darrehanrasool?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-1-dark.svg"><img src="assets/button-1-light.svg" width="auto" alt="All repositories"></picture></a>&nbsp;&nbsp;<a href="https://linkedin.com/in/darrehanrasool"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-2-dark.svg"><img src="assets/button-2-light.svg" width="auto" alt="LinkedIn"></picture></a>
+
+<a href="https://metawka.github.io/expressive-profile/?from=darrehanrasool"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/credit-dark.svg"><img src="assets/credit-light.svg" width="auto" alt="Made with Expressive Profile"></picture></a>
+
+</div>

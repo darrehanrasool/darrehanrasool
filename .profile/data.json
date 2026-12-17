@@ -1,0 +1,186 @@
+{
+ "key": "a5f4d31a",
+ "stars": 2,
+ "contributions": 447,
+ "repos": 2,
+ "followers": 76,
+ "languages": [
+  [
+   "Jupyter Notebook",
+   15582866
+  ],
+  [
+   "JavaScript",
+   3862746
+  ],
+  [
+   "HTML",
+   3485254
+  ],
+  [
+   "Python",
+   2157610
+  ],
+  [
+   "CSS",
+   1875659
+  ],
+  [
+   "TypeScript",
+   180285
+  ],
+  [
+   "SCSS",
+   28496
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 0,
+    "day": 29,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 30,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 1,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 2,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 3,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 4,
+    "today": false
+   },
+   {
+    "c": 4,
+    "day": 5,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 6,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 7,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 8,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 9,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 10,
+    "today": false
+   },
+   {
+    "c": 70,
+    "day": 11,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 12,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 28,
+    "day": 13,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 14,
+    "today": false
+   },
+   {
+    "c": 5,
+    "day": 15,
+    "today": false
+   },
+   {
+    "c": 10,
+    "day": 16,
+    "today": false
+   },
+   {
+    "c": 3,
+    "day": 17,
+    "today": true
+   },
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 5,
+  "longest": 9
+ },
+ "pins": [
+  {
+   "name": "darrehanrasool",
+   "url": "https://github.com/darrehanrasool/darrehanrasool",
+   "text": "\"Dar Rehan Rasool's GitHub Overview Repository .Turning errors into art in the world of coding chaos.\"",
+   "fork": false,
+   "stars": 1,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "Recursion",
+   "url": "https://github.com/darrehanrasool/Recursion",
+   "text": "\"Python recursion repository featuring core recursive concepts, base case design, practical exercises, and clean code examples for algorithmic problem solving and reusable recursive patterns.\"",
+   "fork": false,
+   "stars": 1,
+   "language": "Python",
+   "topics": []
+  }
+ ],
+ "all": [
+  {
+   "name": "Recursion",
+   "url": "https://github.com/darrehanrasool/Recursion",
+   "text": "\"Python recursion repository featuring core recursive concepts, base case design, practical exercises, and clean code examples for algorithmic problem solving and reusable recursive patterns.\"",
+   "fork": false,
+   "stars": 1,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "darrehanrasool",
+   "url": "https://github.com/darrehanrasool/darrehanrasool",
+   "text": "\"Dar Rehan Rasool's GitHub Overview Repository .Turning errors into art in the world of coding chaos.\"",
+   "fork": false,
+   "stars": 1,
+   "language": null,
+   "topics": []
+  }
+ ]
+}
