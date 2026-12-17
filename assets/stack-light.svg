@@ -1,67 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="342" viewBox="0 0 840 342" role="img" aria-label="Tech stack">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="252" viewBox="0 0 840 252" role="img" aria-label="Tech stack">
 <style>text{font-family:"Google Sans","Segoe UI",Roboto,sans-serif}</style>
-<rect width="840" height="342" rx="32" fill="#f1f3f9"/>
+<rect width="840" height="252" rx="32" fill="#f1f3f9"/>
 <text x="28" y="44" fill="#181c20" style="font-size:21px;font-weight:700">Tech stack</text>
 <text x="28" y="82" fill="#42474e" style="font-size:12px;font-weight:700;letter-spacing:1.1px">AI &amp; DATA</text>
 <rect x="28.5" y="96" width="96.0" height="35" rx="10" fill="#f1f3f9" stroke="#c2c7cf"/>
 <circle cx="43.5" cy="113.5" r="4.5" fill="#3776ab"/>
-<text x="54.5" y="118.0" fill="#42474e" style="font-size:13.5px;font-weight:500">Python</text>
+<text x="55.5" y="118.0" fill="#42474e" style="font-size:14px;font-weight:500">Python</text>
 <rect x="134.5" y="96" width="96.0" height="35" rx="10" fill="#f1f3f9" stroke="#c2c7cf"/>
 <circle cx="149.5" cy="113.5" r="4.5" fill="#ee4c2c"/>
-<text x="160.5" y="118.0" fill="#42474e" style="font-size:13.5px;font-weight:500">PyTorch</text>
-<rect x="240.5" y="96" width="116.0" height="35" rx="10" fill="#f1f3f9" stroke="#c2c7cf"/>
+<text x="161.5" y="118.0" fill="#42474e" style="font-size:14px;font-weight:500">PyTorch</text>
+<rect x="240.5" y="96" width="120.0" height="35" rx="10" fill="#f1f3f9" stroke="#c2c7cf"/>
 <circle cx="255.5" cy="113.5" r="4.5" fill="#ff6f00"/>
-<text x="266.5" y="118.0" fill="#42474e" style="font-size:13.5px;font-weight:500">TensorFlow</text>
-<rect x="366.5" y="96" width="131.6" height="35" rx="10" fill="#f1f3f9" stroke="#c2c7cf"/>
-<circle cx="381.5" cy="113.5" r="4.5" fill="#f7931e"/>
-<text x="392.5" y="118.0" fill="#42474e" style="font-size:13.5px;font-weight:500">Scikit-learn</text>
-<rect x="508.1" y="96" width="131.6" height="35" rx="10" fill="#f1f3f9" stroke="#c2c7cf"/>
-<circle cx="523.1" cy="113.5" r="4.5" fill="#ffd21e"/>
-<text x="534.1" y="118.0" fill="#42474e" style="font-size:13.5px;font-weight:500">Transformers</text>
-<rect x="28.5" y="141" width="96.0" height="35" rx="10" fill="#f1f3f9" stroke="#c2c7cf"/>
-<circle cx="43.5" cy="158.5" r="4.5" fill="#150458"/>
-<text x="54.5" y="163.0" fill="#42474e" style="font-size:13.5px;font-weight:500">Pandas</text>
-<rect x="134.5" y="141" width="96.0" height="35" rx="10" fill="#f1f3f9" stroke="#c2c7cf"/>
-<circle cx="149.5" cy="158.5" r="4.5" fill="#4dabcf"/>
-<text x="160.5" y="163.0" fill="#42474e" style="font-size:13.5px;font-weight:500">NumPy</text>
-<rect x="240.5" y="141" width="96.0" height="35" rx="10" fill="#f1f3f9" stroke="#c2c7cf"/>
-<circle cx="255.5" cy="158.5" r="4.5" fill="#5c3ee8"/>
-<text x="266.5" y="163.0" fill="#42474e" style="font-size:13.5px;font-weight:500">OpenCV</text>
-<rect x="346.5" y="141" width="96.0" height="35" rx="10" fill="#f1f3f9" stroke="#c2c7cf"/>
-<circle cx="361.5" cy="158.5" r="4.5" fill="#009688"/>
-<text x="372.5" y="163.0" fill="#42474e" style="font-size:13.5px;font-weight:500">FastAPI</text>
-<rect x="452.5" y="141" width="116.0" height="35" rx="10" fill="#f1f3f9" stroke="#c2c7cf"/>
-<circle cx="467.5" cy="158.5" r="4.5" fill="#10b981"/>
-<text x="478.5" y="163.0" fill="#42474e" style="font-size:13.5px;font-weight:500">Matplotlib</text>
-<text x="28" y="208" fill="#42474e" style="font-size:12px;font-weight:700;letter-spacing:1.1px">WEB, DEVOPS &amp; TESTING</text>
-<rect x="28.5" y="222" width="96.0" height="35" rx="10" fill="#f1f3f9" stroke="#c2c7cf"/>
-<circle cx="43.5" cy="239.5" r="4.5" fill="#61dafb"/>
-<text x="54.5" y="244.0" fill="#42474e" style="font-size:13.5px;font-weight:500">React</text>
-<rect x="134.5" y="222" width="96.0" height="35" rx="10" fill="#f1f3f9" stroke="#c2c7cf"/>
-<circle cx="149.5" cy="239.5" r="4.5" fill="#000000"/>
-<text x="160.5" y="244.0" fill="#42474e" style="font-size:13.5px;font-weight:500">Next.js</text>
-<rect x="240.5" y="222" width="116.0" height="35" rx="10" fill="#f1f3f9" stroke="#c2c7cf"/>
-<circle cx="255.5" cy="239.5" r="4.5" fill="#3178c6"/>
-<text x="266.5" y="244.0" fill="#42474e" style="font-size:13.5px;font-weight:500">TypeScript</text>
-<rect x="366.5" y="222" width="96.0" height="35" rx="10" fill="#f1f3f9" stroke="#c2c7cf"/>
-<circle cx="381.5" cy="239.5" r="4.5" fill="#5fa04e"/>
-<text x="392.5" y="244.0" fill="#42474e" style="font-size:13.5px;font-weight:500">Node.js</text>
-<rect x="472.5" y="222" width="131.6" height="35" rx="10" fill="#f1f3f9" stroke="#c2c7cf"/>
-<circle cx="487.5" cy="239.5" r="4.5" fill="#06b6d4"/>
-<text x="498.5" y="244.0" fill="#42474e" style="font-size:13.5px;font-weight:500">Tailwind CSS</text>
-<rect x="28.5" y="267" width="96.0" height="35" rx="10" fill="#f1f3f9" stroke="#c2c7cf"/>
-<circle cx="43.5" cy="284.5" r="4.5" fill="#47a248"/>
-<text x="54.5" y="289.0" fill="#42474e" style="font-size:13.5px;font-weight:500">MongoDB</text>
-<rect x="134.5" y="267" width="96.0" height="35" rx="10" fill="#f1f3f9" stroke="#c2c7cf"/>
-<circle cx="149.5" cy="284.5" r="4.5" fill="#2496ed"/>
-<text x="160.5" y="289.0" fill="#42474e" style="font-size:13.5px;font-weight:500">Docker</text>
-<rect x="240.5" y="267" width="147.2" height="35" rx="10" fill="#f1f3f9" stroke="#c2c7cf"/>
-<circle cx="255.5" cy="284.5" r="4.5" fill="#2088ff"/>
-<text x="266.5" y="289.0" fill="#42474e" style="font-size:13.5px;font-weight:500">GitHub Actions</text>
-<rect x="397.7" y="267" width="96.0" height="35" rx="10" fill="#f1f3f9" stroke="#c2c7cf"/>
-<circle cx="412.7" cy="284.5" r="4.5" fill="#ff6c37"/>
-<text x="423.7" y="289.0" fill="#42474e" style="font-size:13.5px;font-weight:500">Postman</text>
-<rect x="503.7" y="267" width="96.0" height="35" rx="10" fill="#f1f3f9" stroke="#c2c7cf"/>
-<circle cx="518.7" cy="284.5" r="4.5" fill="#0a9edc"/>
-<text x="529.7" y="289.0" fill="#42474e" style="font-size:13.5px;font-weight:500">Pytest</text>
+<text x="267.5" y="118.0" fill="#42474e" style="font-size:14px;font-weight:500">TensorFlow</text>
+<rect x="370.5" y="96" width="96.0" height="35" rx="10" fill="#f1f3f9" stroke="#c2c7cf"/>
+<circle cx="385.5" cy="113.5" r="4.5" fill="#009688"/>
+<text x="397.5" y="118.0" fill="#42474e" style="font-size:14px;font-weight:500">FastAPI</text>
+<rect x="476.5" y="96" width="96.0" height="35" rx="10" fill="#f1f3f9" stroke="#c2c7cf"/>
+<circle cx="491.5" cy="113.5" r="4.5" fill="#4dabcf"/>
+<text x="503.5" y="118.0" fill="#42474e" style="font-size:14px;font-weight:500">NumPy</text>
+<text x="28" y="162" fill="#42474e" style="font-size:12px;font-weight:700;letter-spacing:1.1px">WEB &amp; DEVOPS</text>
+<rect x="28.5" y="176" width="96.0" height="35" rx="10" fill="#f1f3f9" stroke="#c2c7cf"/>
+<circle cx="43.5" cy="193.5" r="4.5" fill="#000000"/>
+<text x="55.5" y="198.0" fill="#42474e" style="font-size:14px;font-weight:500">Next.js</text>
+<rect x="134.5" y="176" width="120.0" height="35" rx="10" fill="#f1f3f9" stroke="#c2c7cf"/>
+<circle cx="149.5" cy="193.5" r="4.5" fill="#3178c6"/>
+<text x="161.5" y="198.0" fill="#42474e" style="font-size:14px;font-weight:500">TypeScript</text>
+<rect x="264.5" y="176" width="96.0" height="35" rx="10" fill="#f1f3f9" stroke="#c2c7cf"/>
+<circle cx="279.5" cy="193.5" r="4.5" fill="#2496ed"/>
+<text x="291.5" y="198.0" fill="#42474e" style="font-size:14px;font-weight:500">Docker</text>
+<rect x="370.5" y="176" width="152.0" height="35" rx="10" fill="#f1f3f9" stroke="#c2c7cf"/>
+<circle cx="385.5" cy="193.5" r="4.5" fill="#2088ff"/>
+<text x="397.5" y="198.0" fill="#42474e" style="font-size:14px;font-weight:500">GitHub Actions</text>
+<rect x="532.5" y="176" width="96.0" height="35" rx="10" fill="#f1f3f9" stroke="#c2c7cf"/>
+<circle cx="547.5" cy="193.5" r="4.5" fill="#ff6c37"/>
+<text x="559.5" y="198.0" fill="#42474e" style="font-size:14px;font-weight:500">Postman</text>
 </svg>
