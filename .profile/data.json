@@ -1,37 +1,13 @@
 {
- "key": "a5f4d31a",
+ "key": "b3e70b3f",
  "stars": 2,
- "contributions": 447,
+ "contributions": 448,
  "repos": 2,
  "followers": 76,
  "languages": [
   [
-   "Jupyter Notebook",
-   15582866
-  ],
-  [
-   "JavaScript",
-   3862746
-  ],
-  [
-   "HTML",
-   3485254
-  ],
-  [
    "Python",
-   2157610
-  ],
-  [
-   "CSS",
-   1875659
-  ],
-  [
-   "TypeScript",
-   180285
-  ],
-  [
-   "SCSS",
-   28496
+   9720
   ]
  ],
  "days": [
@@ -131,7 +107,7 @@
     "today": false
    },
    {
-    "c": 3,
+    "c": 4,
     "day": 17,
     "today": true
    },
