@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="134" height="44" viewBox="0 0 134 44" role="img" aria-label="LinkedIn">
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="44" viewBox="0 0 128 44" role="img" aria-label="LinkedIn">
   <title>LinkedIn</title>
   <style>text{font-family:"Google Sans","Segoe UI",Roboto,sans-serif}</style>
-  <rect width="134" height="44" rx="22" fill="#d5e4f7"/>
-  <rect x="16" y="11" width="22" height="22" rx="5" fill="#0A66C2"/>
-  <text x="27" y="26.5" fill="#ffffff" text-anchor="middle" style="font-size:13px;font-weight:800;">in</text>
-  <text x="46" y="27" fill="#3a4857" style="font-size:14.5px;font-weight:600;">LinkedIn</text>
+  <rect width="128" height="44" rx="22" fill="#d5e4f7"/>
+  <rect x="16" y="12" width="20" height="20" rx="4.5" fill="#0A66C2"/>
+  <text x="26" y="26" fill="#ffffff" text-anchor="middle" style="font-size:12px;font-weight:800;">in</text>
+  <text x="44" y="26.5" fill="#3a4857" style="font-size:14px;font-weight:600;">LinkedIn</text>
 </svg>

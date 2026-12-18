@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="156" height="44" viewBox="0 0 156 44" role="img" aria-label="MLOps Forge">
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="44" viewBox="0 0 150 44" role="img" aria-label="MLOps Forge">
   <title>MLOps Forge</title>
   <style>text{font-family:"Google Sans","Segoe UI",Roboto,sans-serif}</style>
-  <rect width="156" height="44" rx="22" fill="#059669"/>
-  <rect x="15" y="11" width="22" height="22" rx="6" fill="#ECFDF5"/>
-  <circle cx="22" cy="17" r="2.2" fill="#065F46"/>
-  <circle cx="22" cy="27" r="2.2" fill="#065F46"/>
-  <circle cx="30" cy="20" r="2.2" fill="#065F46"/>
-  <path d="M22 19.2V24.8M22 24.8C22 22 30 23.5 30 22.2" stroke="#065F46" stroke-width="1.8" stroke-linecap="round" fill="none"/>
-  <text x="44" y="27" fill="#ffffff" style="font-size:14.5px;font-weight:600;">MLOps Forge</text>
+  <rect width="150" height="44" rx="22" fill="#d5e4f7"/>
+  <rect x="15" y="12" width="20" height="20" rx="5" fill="#059669"/>
+  <circle cx="21.5" cy="17" r="2" fill="#ffffff"/>
+  <circle cx="21.5" cy="27" r="2" fill="#ffffff"/>
+  <circle cx="28.5" cy="20" r="2" fill="#ffffff"/>
+  <path d="M21.5 19V25M21.5 25C21.5 22.2 28.5 23.4 28.5 22" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" fill="none"/>
+  <text x="43" y="26.5" fill="#3a4857" style="font-size:14px;font-weight:600;">MLOps Forge</text>
 </svg>
