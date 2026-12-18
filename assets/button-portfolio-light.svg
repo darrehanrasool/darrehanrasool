@@ -1,1 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="164" height="56" viewBox="0 0 164 56" role="img" aria-label="Portfolio"><style>text{font-family:"Google Sans","Segoe UI",Roboto,sans-serif}</style><rect width="164" height="56" rx="28" fill="#0061a4"/><circle cx="34" cy="28" r="9" fill="none" stroke="#ffffff" stroke-width="2"/><ellipse cx="34" cy="28" rx="4.5" ry="9" fill="none" stroke="#ffffff" stroke-width="1.6"/><line x1="25" y1="28" x2="43" y2="28" stroke="#ffffff" stroke-width="1.6"/><text x="54" y="34" fill="#ffffff" style="font-size:17px;font-weight:600;">Portfolio</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="134" height="44" viewBox="0 0 134 44" role="img" aria-label="Portfolio">
+  <title>Portfolio</title>
+  <style>text{font-family:"Google Sans","Segoe UI",Roboto,sans-serif}</style>
+  <rect width="134" height="44" rx="22" fill="#0061a4"/>
+  <circle cx="27" cy="22" r="8" fill="none" stroke="#ffffff" stroke-width="1.8"/>
+  <ellipse cx="27" cy="22" rx="4" ry="8" fill="none" stroke="#ffffff" stroke-width="1.4"/>
+  <line x1="19" y1="22" x2="35" y2="22" stroke="#ffffff" stroke-width="1.4"/>
+  <text x="43" y="27" fill="#ffffff" style="font-size:14.5px;font-weight:600;">Portfolio</text>
+</svg>
