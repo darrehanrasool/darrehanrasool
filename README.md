@@ -21,8 +21,7 @@
 <p align="center">
   <a href="https://github.com/darrehanrasool?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-1-dark.svg?v=3"><img src="assets/button-1-light.svg?v=3" height="44" alt="All repositories"></picture></a>&nbsp;
   <a href="https://linkedin.com/in/darrehanrasool"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-2-dark.svg?v=3"><img src="assets/button-2-light.svg?v=3" height="44" alt="LinkedIn"></picture></a>&nbsp;
-  <a href="https://portfolio-blue-delta-71.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-portfolio-dark.svg?v=3"><img src="assets/button-portfolio-light.svg?v=3" height="44" alt="Portfolio"></picture></a>&nbsp;
-  <a href="https://git-8d3m.onrender.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-mlops-dark.svg?v=3"><img src="assets/button-mlops-light.svg?v=3" height="44" alt="MLOps Forge"></picture></a>
+  <a href="https://portfolio-blue-delta-71.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-portfolio-dark.svg?v=3"><img src="assets/button-portfolio-light.svg?v=3" height="44" alt="Portfolio"></picture></a>
 </p>
 
 <a href="https://metawka.github.io/expressive-profile/?from=darrehanrasool"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/credit-dark.svg"><img src="assets/credit-light.svg" width="auto" alt="Made with Expressive Profile"></picture></a>
